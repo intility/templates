@@ -16,7 +16,7 @@ RUN --mount=type=secret,id=NODE_AUTH_TOKEN,env=NODE_AUTH_TOKEN \
 COPY . .
 RUN npm run build
 
-FROM ghcr.io/intility/nginx-unprivileged-react:2.6.5@sha256:7fe77cd7ea502f2f7aebf61e416f31cda2bc4f0cfc0a8ab60048d2f642d01fd5
+FROM ghcr.io/intility/nginx-unprivileged-react:2.6.6@sha256:cc8c4217155a3e324ccf4057debc9988e00eee5d3dab6090a038176c138de8b8
 
 # Copy build files
 COPY --from=build /src/dist /usr/share/nginx/html
