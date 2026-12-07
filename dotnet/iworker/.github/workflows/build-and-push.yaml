@@ -18,7 +18,7 @@ jobs:
       packages: write
       attestations: write
       artifact-metadata: write
-    uses: intility/reusable-dotnet/.github/workflows/dotnet.yaml@a88ae9bdb279ac44f99036782c49d894aa108c4f # v2.0.0
+    uses: intility/reusable-dotnet/.github/workflows/dotnet.yaml@452d7795dc23a12c8aef749b6312e735dad2697b # v2.2.0
     with:
       directory: ./
       docker: ${{ github.event_name != 'pull_request' }}
