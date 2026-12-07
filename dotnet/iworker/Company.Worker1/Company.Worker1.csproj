@@ -24,6 +24,6 @@
 		<PackageReference Include="Intility.Extensions.Logging.Elasticsearch" Version="3.1.9" />
 		<PackageReference Include="Intility.Extensions.Logging.Sentry" Version="3.1.9" />
 		<PackageReference Include="Microsoft.Identity.Abstractions" Version="12.8.0" />
-		<PackageReference Include="Microsoft.Identity.Web" Version="4.16.1" />
+		<PackageReference Include="Microsoft.Identity.Web" Version="4.18.0" />
 	</ItemGroup>
 </Project>
