@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.3.9](https://github.com/intility/templates/compare/dotnet-v2.3.8...dotnet-v2.3.9) (2026-12-08)
+
+
+### Bug Fixes
+
+* **dotnet:** Bump Microsoft.Extensions.Hosting from 10.0.14 to 11.0.0 ([#770](https://github.com/intility/templates/issues/770)) ([495ae07](https://github.com/intility/templates/commit/495ae07122e5d8d3e1ed08cfe3b8700162dccb41))
+* **dotnet:** Bump Microsoft.Identity.Web from 4.16.1 to 4.18.0 ([#784](https://github.com/intility/templates/issues/784)) ([5c6ab8b](https://github.com/intility/templates/commit/5c6ab8bda78206747a5f831f4ee5fffd1def9845))
+* **dotnet:** Bump Swashbuckle.AspNetCore.SwaggerUI from 10.3.1 to 11.0.1 ([#783](https://github.com/intility/templates/issues/783)) ([5ecc7b7](https://github.com/intility/templates/commit/5ecc7b7eda709ca2658f9a31efb556a26df3f3da))
+* **dotnet:** Bump the dependencies group with 8 updates ([#782](https://github.com/intility/templates/issues/782)) ([9eeda7f](https://github.com/intility/templates/commit/9eeda7fb3aa3c0537e622daf61e6ba05ee02f9f1))
+
+
+### Performance Improvements
+
+* rightsize default CPU requests ([#759](https://github.com/intility/templates/issues/759)) ([ace9f5e](https://github.com/intility/templates/commit/ace9f5ee7b871799f391d0aa19fef60b217c9039))
+
 ## [2.3.8](https://github.com/intility/templates/compare/dotnet-v2.3.7...dotnet-v2.3.8) (2026-11-03)
 
 
