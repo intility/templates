@@ -64,5 +64,6 @@
 	},
 	"engines": {
 		"node": ">=18.0"
-	}
+	},
+	"packageManager": "npm@12.2.3"
 }
